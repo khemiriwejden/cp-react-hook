@@ -1,0 +1,29 @@
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.movie-poster {
+  width: 100%;
+  height: auto;
+}
+
+.movie-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.movie-content h3 {
+  font-size: 1.2rem;
+}
+
+.movie-content p {
+  color: #475569;
+  margin: 0;
+}
+
+.movie-meta {
+  font-weight: 700;
+}

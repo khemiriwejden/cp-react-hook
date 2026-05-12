@@ -1,0 +1,157 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1e293b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.app-shell {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+header {
+  margin-bottom: 24px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 2.5vw, 3rem);
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 1.4rem;
+}
+
+p {
+  line-height: 1.6;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.movie-form {
+  display: grid;
+  gap: 16px;
+}
+
+.movie-form label,
+.filter-row label {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.movie-form input,
+.movie-form textarea,
+.filter-row input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 12px 14px;
+  outline: none;
+}
+
+.movie-form textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.movie-form button {
+  align-self: start;
+  width: fit-content;
+  border: none;
+  border-radius: 999px;
+  background: #0f766e;
+  color: white;
+  padding: 12px 24px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.movie-form button:hover {
+  background: #115e59;
+}
+
+.filter-row {
+  display: grid;
+  gap: 16px;
+}
+
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.movie-card {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+.movie-poster {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.movie-content {
+  padding: 18px;
+}
+
+.movie-content h3 {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+}
+
+.movie-content p {
+  margin: 0 0 14px;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.movie-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.empty-state {
+  padding: 20px;
+  text-align: center;
+  color: #475569;
+}
+
+@media (min-width: 720px) {
+  .movie-form,
+  .filter-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
